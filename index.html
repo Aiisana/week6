@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Brawl Tasks — Aisana SE-2428</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="myStyle.css">
+</head>
+<body>
+	<div class="page-frame">
+  <header id="main-header">
+    <div class="brand-wrap">
+      <h1>Multi Manager Tasks</h1>
+      <center><h3>Aisana — Group SE-2428</h3></center>
+    </div>
+  </header>
+
+  <div class="content-wrapper">
+    <div class="main-content">
+      <section id="todo-app">
+        <div class="top-area">
+  <input id="task-input" type="text" placeholder="Add new task..." />
+  <button id="add-btn">Add Task</button>
+        </div>
+
+        <div class="controls">
+			<select id="filter">
+			<option value="all">All</option>
+			<option value="active">Active</option>
+			<option value="done">Completed</option>
+			</select>
+			<button id="clear-done">Clear Completed</button>
+        </div>
+
+        <div id="list-wrap">
+          <ul id="todo-list" class="todo-list">
+          </ul>
+        </div>
+
+        <div class="present-area">
+			<br>
+			<button id="show-presentation">Show Ideas</button>
+        </div>
+
+        <section id="basics">
+		<div class="row-a">
+			<button id="hello-btn">Hello</button>
+			<button id="vars-demo">Variables</button>
+		</div>
+		<div class="row-b">
+			<p id="p2">This text can be changed</p>
+			<button id="p2-btn">Change Text</button>
+		</div>
+		<div class="row-c">
+			<div id="style-box">Style this block</div>
+			<button id="bg-btn">Background</button>
+			<button id="font-btn">Font Size</button>
+		</div>
+		<div class="row-d">
+			<ul id="demo-list"></ul>
+			<button id="add-item">Add Item</button>
+			<button id="remove-item">Remove Item</button>
+		</div>
+		<div class="row-e">
+			<div id="mouse-box">Hover me</div>
+		</div>
+		<div class="row-f">
+			<input id="live-input" type="text" placeholder="Type here..." />
+			<span id="live-output"></span>
+		</div>
+		<div class="row-g">
+			<input id="c1" type="number" placeholder="a" />
+			<input id="c2" type="number" placeholder="b" />
+			<button id="op-plus">+</button>
+			<button id="op-minus">-</button>
+			<button id="op-mul">×</button>
+			<button id="op-div">÷</button>
+			<span id="calc-result"></span>
+		</div>
+		<div class="row-h">
+			<input id="email" type="email" placeholder="email" />
+			<button id="validate">Validate</button>
+			<span id="val-error"></span>
+		</div>
+        </section>
+
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <small>Theme: Pink-purple Brawl Stars vibes</small>
+  </footer>
+  </div>
+
+  <script src="functionality.js"></script>
+</body>
+</html>

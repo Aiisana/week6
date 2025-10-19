@@ -1,0 +1,302 @@
+body {
+  font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #0f0a1a 0%, #1a0d2e 30%, #2d1b4e 100%);
+  color: #e8e2f0;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.page-frame {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+#main-header {
+  background: linear-gradient(90deg, rgba(255, 95, 177, 0.1) 0%, rgba(191, 72, 255, 0.1) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 24px 32px;
+}
+
+#main-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #ff5fb1 0%, #bf48ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 0 30px rgba(191, 72, 255, 0.4);
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-wrap h3 {
+  color: #b8a9c9;
+  font-weight: 400;
+  font-size: 16px;
+  margin: 0;
+}
+
+#todo-app {
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.03);
+  margin: 0;
+  border-radius: 0;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(5px);
+}
+
+.card h3 {
+  color: #ff5fb1;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  text-shadow: 0 0 20px rgba(255, 95, 177, 0.3);
+}
+
+.top-area {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+input[type="text"], input[type="email"], input[type="number"], select {
+  flex: 1;
+  min-width: 200px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  outline: none;
+  background: rgba(255, 255, 255, 0.05);
+  color: #e8e2f0;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="number"]:focus, select:focus {
+  border-color: #ff5fb1;
+  box-shadow: 0 0 0 4px rgba(255, 95, 177, 0.1);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+input::placeholder {
+  color: #8a7a9a;
+}
+
+button {
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #ff5fb1 0%, #bf48ff 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(255, 95, 177, 0.2);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 95, 177, 0.3);
+  filter: brightness(1.1);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(255, 95, 177, 0.2);
+}
+
+button.secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #e8e2f0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+button.secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.todo-list li:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 95, 177, 0.2);
+}
+
+.todo-list li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.todo-list li button {
+  padding: 8px 12px;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.todo-list li button.del {
+  background: rgba(255, 95, 95, 0.2);
+  color: #ff9595;
+  border: 1px solid rgba(255, 95, 95, 0.3);
+}
+
+.todo-list li button.del:hover {
+  background: rgba(255, 95, 95, 0.3);
+  border-color: rgba(255, 95, 95, 0.5);
+}
+
+#basics {
+  margin-top: 24px;
+}
+
+#basics .row-a, #basics .row-b, #basics .row-c, #basics .row-d, #basics .row-e, #basics .row-f, #basics .row-g, #basics .row-h {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0;
+  flex-wrap: wrap;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#style-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  min-width: 200px;
+  text-align: center;
+}
+
+#mouse-box {
+  width: 200px;
+  height: 80px;
+  background: linear-gradient(135deg, #3b1652 0%, #5a2a7a 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 95, 177, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+#mouse-box:hover {
+  background: linear-gradient(135deg, #ff5fb1 0%, #bf48ff 100%);
+  border-color: rgba(255, 95, 177, 0.5);
+  transform: scale(1.05);
+}
+
+footer {
+  background: rgba(255, 255, 255, 0.02);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px 32px;
+  text-align: center;
+}
+
+footer small {
+  color: #8a7a9a;
+  font-size: 14px;
+}
+
+#live-output {
+  color: #ff5fb1;
+  font-weight: 500;
+  margin-left: 12px;
+}
+
+#calc-result {
+  color: #bf48ff;
+  font-weight: 600;
+  font-size: 18px;
+  margin-left: 12px;
+}
+
+#val-error {
+  margin-left: 12px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+  
+  #main-header {
+    padding: 20px 24px;
+  }
+  
+  #main-header h1 {
+    font-size: 28px;
+  }
+  
+  #todo-app {
+    padding: 24px;
+  }
+  
+  .top-area {
+    flex-direction: column;
+  }
+  
+  input[type="text"], input[type="email"], input[type="number"], select {
+    min-width: 100%;
+  }
+  
+  .controls {
+    flex-direction: column;
+  }
+  
+  #basics .row-a, #basics .row-b, #basics .row-c, #basics .row-d, #basics .row-e, #basics .row-f, #basics .row-g, #basics .row-h {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
